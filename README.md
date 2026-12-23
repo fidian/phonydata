@@ -558,7 +558,7 @@ This will set the words, addresses, phone numbers, and other generators to match
 Development
 -----------
 
-This module is licensed under the [MIT License][License] with an additional non-advertising clause.  See the [full license text][License] for information.
+This module is licensed under the [MIT License][License].  See the [full license text][License] for information.
 
 
 [casual]: https://github.com/boo1ean/casual
